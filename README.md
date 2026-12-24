@@ -16,10 +16,10 @@ Optional: JSON string of data to pass into request. Default `"{}"`.
 ## Example usage
 
 ```yaml
-uses: muinmomin/webhook-action@v1.0.0
+uses: muinmomin/webhook-action@v2.0.0
 with:
   url: ${{ secrets.WEBHOOK_URL }}
-  data: "{'command': 'publish'}"
+  data: '{"command": "publish"}'
 ```
 
 
